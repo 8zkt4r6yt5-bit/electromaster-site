@@ -18,7 +18,7 @@
       <a class="brand" href="#home" aria-label="ЭлектроМастер — на главную"><span class="brand__mark">Э<span>М</span></span><span class="brand__name">ЭЛЕКТРО<span>МАСТЕР</span><small>ТОЧНОСТЬ В КАЖДОМ СОЕДИНЕНИИ</small></span></a>
       <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
       <nav class="nav" id="nav">
-        <a href="#services">Услуги</a><a href="#about">О компании</a><a href="#process">Как работаем</a><a href="#faq">Вопросы</a>
+        <a href="#services">Услуги</a><a href="#calculator">Калькулятор</a><a href="#about">О компании</a><a href="#process">Как работаем</a><a href="#faq">Вопросы</a>
       </nav>
       <a class="nav-phone" href="tel:+79990000000">+7 (999) 000-00-00 <small>Ежедневно, 9:00–20:00</small></a>
       <a class="button button--small" href="#contact">Обсудить задачу <span>↗</span></a>
@@ -56,6 +56,27 @@
       </div>
       <p class="notice">Перечень услуг демонстрационный. Фактические работы выполняются после оценки объекта, проверки условий и подтверждения квалификации исполнителя.</p>
     </div></section>
+
+
+    <section class="calculator-section section" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="eyebrow eyebrow--dark">ПРЕДВАРИТЕЛЬНЫЙ РАСЧЁТ</div><h2>Оцените бюджет<br><em>вашей задачи.</em></h2></div>
+          <p>Выберите тип работ и укажите объём. Калькулятор покажет ориентир, чтобы было проще начать разговор.</p>
+        </div>
+        <div class="calculator">
+          <div class="calculator__fields">
+            <label>Тип работ
+              <select id="calcType"><option value="point">Монтаж электроточек</option><option value="diagnostics">Диагностика неисправности</option><option value="equipment">Замена оборудования</option><option value="shield">Сборка / модернизация щита</option></select>
+            </label>
+            <label><span id="calcQuantityLabel">Количество точек</span><input id="calcQuantity" type="number" min="1" max="500" value="10" inputmode="numeric"></label>
+            <div class="calculator__hint" id="calcHint">Укажите примерное количество розеток, выключателей и выводов.</div>
+          </div>
+          <div class="calculator__result" aria-live="polite"><span class="calculator__result-label">ОРИЕНТИРОВОЧНЫЙ БЮДЖЕТ</span><strong id="calcResult">14 400–21 600 ₽</strong><p id="calcDescription">Предварительная оценка монтажа 10 электроточек.</p><a class="button button--light" id="calcContact" href="#contact">Обсудить расчёт <span>↗</span></a></div>
+        </div>
+        <p class="calculator-disclaimer">Расчёт демонстрационный и использует условные расценки, заложенные в коде. Это не оферта и не смета. Итоговая стоимость зависит от объекта, материалов, состояния проводки, способа монтажа и требований безопасности. Подбор сечений кабеля, защитных аппаратов и схем должен выполняться специалистом после проверки исходных данных.</p>
+      </div>
+    </section>
 
     <section class="about section section--dark" id="about"><div class="container about-grid"><div class="about-art"><div class="about-art__ring"></div><div class="about-art__symbol">ϟ</div><span class="about-art__caption">ENGINEERED<br>WITH CARE</span></div><div class="about-copy"><div class="eyebrow"><span></span> О ПОДХОДЕ</div><h2>Не просто подключить.<br><em>Сделать правильно.</em></h2><p>«ЭлектроМастер» — демонстрационный бренд электротехнических услуг. В основе подхода — аккуратность, понятная коммуникация и ответственное отношение к безопасности.</p><div class="values"><div><b>01</b><span><strong>Прозрачность</strong><small>Объясняем состав работ и логику решений.</small></span></div><div><b>02</b><span><strong>Системность</strong><small>Учитываем задачу целиком, а не отдельный элемент.</small></span></div><div><b>03</b><span><strong>Аккуратность</strong><small>Уделяем внимание порядку и деталям.</small></span></div></div></div></div></section>
 
