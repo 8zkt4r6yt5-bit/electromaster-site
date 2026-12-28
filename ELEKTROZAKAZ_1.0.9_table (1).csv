@@ -1,0 +1,11 @@
+field,value
+archive_name,ELEKTROZAKAZ_1.0.9_FINAL.zip
+archive_path,artifacts/ELEKTROZAKAZ_1.0.9_FINAL.zip
+sha256,1043ce2819c3aca539b57e93fa8d870da536998f3b884b0d73ccb349faee5a06
+test_report,elektrozakaz/TEST_REPORT.md
+security_audit,elektrozakaz/SECURITY_AUDIT.md
+limitations,elektrozakaz/LIMITATIONS.md
+readme,elektrozakaz/README.md
+tests_dir,elektrozakaz/tests/
+tests_result,32/32 PASS (re-run on extracted FINAL sources, exit 0)
+ci,none
